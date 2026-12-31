@@ -177,23 +177,6 @@ Applied computer vision research. The project is ongoing and will be shared once
 
 ---
 
-## GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Aahil101&hide_border=true&theme=github-dark-blue&background=0D1117" alt="Contribution streak for Aahil101" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aahil101&bg_color=0d1117&color=58a6ff&line=2f81f7&point=ffffff&area=true&area_color=1f3b73&hide_border=true" alt="Contribution activity graph for Aahil101" width="100%" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aahil101/Aahil101/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Aahil101/Aahil101/output/github-snake.svg" alt="Snake eating the contribution graph" width="100%" />
-  </picture>
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f81f7,50:1f3b73,100:0d1117&height=110&section=footer&animation=fadeIn" alt="" width="100%" />
 </p>
