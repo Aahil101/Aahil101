@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#featured-projects">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Incoming+Intern+%40+GE+Vernova;RAG+systems+that+cite+the+page+they+came+from;Raft+clusters+that+survive+leader+failure;Every+AI+claim+measured+against+a+baseline" alt="Incoming Intern at GE Vernova. RAG systems that cite the page they came from. Raft clusters that survive leader failure. Every AI claim measured against a baseline." />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Incoming+Intern+%40+GE+Vernova;Self-correcting+RAG+that+knows+when+to+abstain;Raft+clusters+that+survive+leader+failure;Every+AI+claim+measured+against+a+baseline" alt="Incoming Intern at GE Vernova. Self-correcting RAG that knows when to abstain. Raft clusters that survive leader failure. Every AI claim measured against a baseline." />
   </a>
 </p>
 
@@ -46,16 +46,6 @@ aahil = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aahil101/papertrail">📄 PaperTrail</a></h3>
-      <p>Ask a question about a PDF and get an answer with the page it came from. Says "not in this document" instead of guessing.</p>
-      <p><img src="https://img.shields.io/badge/hit%401-84.9%25%20%E2%86%92%2095.0%25-2ea44f?style=for-the-badge" alt="hit@1 improved from 84.9% to 95.0%" /></p>
-      <p>Hybrid BM25 + dense retrieval fused with RRF, cross-encoder reranking, 129-question benchmark, runs on CPU at zero cost.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-      <img src="https://img.shields.io/badge/BM25%20%2B%20Dense-30363d?style=flat-square" alt="BM25 and dense retrieval" />
-      <img src="https://img.shields.io/badge/Cross--encoder-30363d?style=flat-square" alt="Cross-encoder reranking" />
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/Aahil101/-Adaptive-RAG-Reliability-Engine">🧭 Adaptive RAG Reliability Engine</a></h3>
       <p>Does self-correcting RAG actually help? A LangGraph pipeline over SEC filings that grades its retrieval, rewrites failed queries and abstains when the evidence is missing.</p>
       <p><img src="https://img.shields.io/badge/correctness-34.8%25%20%E2%86%92%2060.7%25-2ea44f?style=for-the-badge" alt="Correctness improved from 34.8% to 60.7%" /></p>
@@ -65,8 +55,6 @@ aahil = {
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Aahil101/Finora-MarketLens">📈 Finora MarketLens</a></h3>
       <p>Market intelligence that shows its sources. Target-aware financial sentiment plus an agent that fetches live prices and news before it answers.</p>
@@ -77,6 +65,8 @@ aahil = {
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
       <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Aahil101/CanvasRAFT">🛰️ CanvasRAFT</a></h3>
       <p>A shared drawing board that keeps working when its leader dies. Built on a 3-node Raft cluster written from scratch.</p>
@@ -87,8 +77,6 @@ aahil = {
       <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
       <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Aahil101/namma-metro-live-tracker-and-simulator">🚇 Namma Metro Live</a></h3>
       <p>Bengaluru's metro has no public real-time feed, so this runs the published GTFS timetables against the real clock and animates every train on the map.</p>
@@ -99,7 +87,9 @@ aahil = {
       <img src="https://img.shields.io/badge/GTFS-30363d?style=flat-square" alt="GTFS" />
       <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/Aahil101/Real-Time-Server-Monitoring-Distributed-Pipeline-">📡 Real-Time Server Monitoring</a></h3>
       <p>A big-data pipeline that streams CPU, memory, network and disk metrics from many servers through Kafka and flags overloaded machines.</p>
       <p><img src="https://img.shields.io/badge/Kafka-4%20topics%20%C2%B7%2030s%20windows-2ea44f?style=for-the-badge" alt="Kafka with 4 topics and 30 second windows" /></p>
