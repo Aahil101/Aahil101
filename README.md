@@ -119,6 +119,7 @@ aahil = {
 | Project | What it is | Stack |
 |---|---|---|
 | **Explainable Breast Cancer Detection** | Attention-based multiple instance learning on histopathology, 5-fold ensemble with LIME and SHAP explanations | Transformers, LIME, SHAP |
+| [**Pulse**](https://github.com/Aahil101/fitness_tracker) | AI nutrition and fitness tracker: photo meal logging, calories resolved from chain menus, CoFID and USDA data, deficit tracking and weight forecasts | React, TypeScript, FastAPI, Supabase, Gemini |
 | [**The Calorie Bank**](https://github.com/Aahil101/calorie-bank) | Calorie tracking as a bank passbook: basal metabolism drains the balance in real time, meals deposit and workouts withdraw | HTML, CSS, JavaScript |
 | [**Hector SLAM Mapping**](https://github.com/Aahil101/HectorSlamMappingMAR) | Indoor mapping and localisation from LiDAR in Gazebo, with an obstacle-avoiding ROS node | ROS, Gazebo, RViz, Python |
 | [**NeetCode Submissions**](https://github.com/Aahil101/neetcode-submissions) | Data structures and algorithms practice | Python |
