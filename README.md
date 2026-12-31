@@ -100,14 +100,14 @@ aahil = {
       <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aahil101/fitness_tracker">🥗 Pulse</a></h3>
-      <p>AI nutrition and fitness tracker. Snap a meal, get an editable draft, and see calories resolved from real nutrition databases.</p>
-      <p><img src="https://img.shields.io/badge/2%2C854-reference%20foods-2ea44f?style=for-the-badge" alt="2,854 reference foods" /></p>
-      <p>Ranked lookup across chain menus, CoFID and USDA data with plausibility checks. Deficit tracking, weight forecasts and an AI coach grounded in your own numbers.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      <h3><a href="https://github.com/Aahil101/Real-Time-Server-Monitoring-Distributed-Pipeline-">📡 Real-Time Server Monitoring</a></h3>
+      <p>A big-data pipeline that streams CPU, memory, network and disk metrics from many servers through Kafka and flags overloaded machines.</p>
+      <p><img src="https://img.shields.io/badge/Kafka-4%20topics%20%C2%B7%2030s%20windows-2ea44f?style=for-the-badge" alt="Kafka with 4 topics and 30 second windows" /></p>
+      <p>A producer publishes to four Kafka topics, two consumer groups on separate machines over ZeroTier ingest them, and PySpark computes 30 s sliding windows (10 s slide) with threshold alerts.</p>
+      <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+      <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/ZeroTier-FFB441?style=flat-square&logo=zerotier&logoColor=black" alt="ZeroTier" />
     </td>
   </tr>
 </table>
@@ -118,7 +118,6 @@ aahil = {
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Real-Time Server Monitoring**](https://github.com/Aahil101/Real-Time-Server-Monitoring-Distributed-Pipeline-) | Distributed telemetry pipeline with 30 s / 10 s sliding-window analytics and threshold alerts across machines on ZeroTier | Kafka, PySpark, Python |
 | **Explainable Breast Cancer Detection** | Attention-based multiple instance learning on histopathology, 5-fold ensemble with LIME and SHAP explanations | Transformers, LIME, SHAP |
 | [**The Calorie Bank**](https://github.com/Aahil101/calorie-bank) | Calorie tracking as a bank passbook: basal metabolism drains the balance in real time, meals deposit and workouts withdraw | HTML, CSS, JavaScript |
 | [**Hector SLAM Mapping**](https://github.com/Aahil101/HectorSlamMappingMAR) | Indoor mapping and localisation from LiDAR in Gazebo, with an obstacle-avoiding ROS node | ROS, Gazebo, RViz, Python |
